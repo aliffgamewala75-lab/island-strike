@@ -1,0 +1,6 @@
+{
+  "name": "ISLAND STRIKE",
+  "description": "Offline 3D third-person battle royale survival shooter featuring 50-participant bot matches, airplane parachute drops, shrinking safe zones, deployable Gloo Walls, Clash Squad 4v4, Lone Wolf, drivable vehicles, original characters, pets, and 4 playable islands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
