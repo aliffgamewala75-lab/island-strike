@@ -1,0 +1,19 @@
+{
+  "name": "ISLAND STRIKE",
+  "short_name": "Island Strike",
+  "description": "Offline 3D third-person battle royale survival shooter with AI bots.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0f14",
+  "theme_color": "#f59e0b",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ISLAND STRIKE</string>
+    <string name="title_activity_main">ISLAND STRIKE</string>
+    <string name="package_name">com.islandstrike.battleroyale</string>
+    <string name="custom_url_scheme">com.islandstrike.battleroyale</string>
+</resources>
